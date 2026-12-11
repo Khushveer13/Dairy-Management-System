@@ -7,7 +7,7 @@ A full-stack, enterprise-ready web application for managing dairy farm operation
 ## Features
 
 - **Dashboard**: High-level visual indicators including active cow counts, daily yields, vaccination alerts, monthly expenditures, and estimated net profit.
-- **Animal Registry**: Manage cow profiles (breed, age, weight, status) and print ear tags containing dynamic QR codes.
+- **Animal Registry**: Manage cow profiles (breed, age, weight, status) and print ear tags.
 - **Milk Yields**: Log daily morning and evening milk production per cow. Visualizes production trends over time.
 - **Vaccination Calendar**: Track healthcare histories, upcoming booster shots, and receive warning banners for overdue vaccinations.
 - **Financial Analysis**: Ledger of operational expenditures (feed, medical, labor, utilities) and monthly audited net profit growth calculations.
@@ -18,7 +18,6 @@ A full-stack, enterprise-ready web application for managing dairy farm operation
 ## Tech Stack
 
 - **Backend**: Spring Boot REST API, Java JDK 25, JPA / Hibernate, PostgreSQL database.
-- **Frontend**: React (TypeScript, Vite, TailwindCSS), Chart.js (Data Visualizations), Lucide Icons.
 
 ---
 
